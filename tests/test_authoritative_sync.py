@@ -77,7 +77,7 @@ class AuthoritativeSyncTests(SyncFixture, unittest.TestCase):
         self.assertFalse((self.plugin / 'docs/guide/01-setup.md').exists())
 
     def test_independent_codex_files_survive_upstream_collisions(self):
-        protected = ['CODEX-RUNTIME.md', 'LICENSE-cursor-team-kit',
+        protected = ['CODEX-RUNTIME.md', 'LICENSE-cursor-team-kit', 'LICENSE-MITNC',
                      'skills/thermo-nuclear-code-quality-review/SKILL.md',
                      'skills/thermo-nuclear-code-quality-review/agents/openai.yaml']
         before = {p: (self.plugin / p).read_bytes() for p in protected}

@@ -14,7 +14,7 @@ from validate import validate
 PRESERVED_SKILL_PATH = 'skills/thermo-nuclear-code-quality-review'
 ADAPTATIONS_PATH = Path(__file__).with_name('codex_adaptations.json')
 SKILL_PATH = re.compile(r'skills/[^/]+/SKILL.md')
-OWNED_FILES = {'plugin.json', 'CODEX-RUNTIME.md', 'LICENSE-cursor-team-kit'}
+OWNED_FILES = {'plugin.json', 'CODEX-RUNTIME.md', 'LICENSE-cursor-team-kit', 'LICENSE-MITNC'}
 HOST_FILES = {'AGENTS.md', 'CLAUDE.md', 'GEMINI.md', 'plugin.json', 'mcp.json'}
 
 

@@ -7,7 +7,7 @@
 [![Validate plugin](https://github.com/LeonardSEO/pstack-for-codex/actions/workflows/validate.yml/badge.svg)](https://github.com/LeonardSEO/pstack-for-codex/actions/workflows/validate.yml)
 [![Upstream sync](https://github.com/LeonardSEO/pstack-for-codex/actions/workflows/sync-upstream.yml/badge.svg)](https://github.com/LeonardSEO/pstack-for-codex/actions/workflows/sync-upstream.yml)
 [![Latest release](https://img.shields.io/github/v/release/LeonardSEO/pstack-for-codex)](https://github.com/LeonardSEO/pstack-for-codex/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0 + MIT](https://img.shields.io/badge/License-MITNC--1.0%20%2B%20MIT-blue.svg)](LICENSE)
 
 An independent Codex adaptation of [Lauren Tan’s pstack](https://github.com/cursor/plugins/tree/main/pstack), with 52 core skills, 23 playbooks, and an additional **Thermo-Nuclear Code Quality Review**. Start with a goal and a checkable completion criterion. The workflows guide your agent through understanding the code, choosing an approach, making the change, and reporting evidence.
 
@@ -154,4 +154,4 @@ See the [sync design](docs/upstream-sync-design.md) for ownership and failure be
 
 Based on [Lauren Tan’s pstack](https://github.com/cursor/plugins/tree/main/pstack), with the additional review skill from [cursor-team-kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit). Original copyright notices are preserved in [LICENSE](LICENSE) and [LICENSE-cursor-team-kit](plugins/pstack-for-codex/LICENSE-cursor-team-kit).
 
-An independent, MIT-licensed adaptation for Codex. This project is not an official Cursor or OpenAI distribution. See [OpenAI’s plugin packaging documentation](https://developers.openai.com/plugins/build/plugins) for the plugin and marketplace formats.
+LeonardSEO’s original contributions are licensed under [MITNC-1.0](LICENSE). Upstream material remains under [MIT](LICENSE). This project is not an official Cursor or OpenAI distribution. See [OpenAI’s plugin packaging documentation](https://developers.openai.com/plugins/build/plugins) for the plugin and marketplace formats.
